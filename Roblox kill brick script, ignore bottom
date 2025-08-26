@@ -1,0 +1,14 @@
+
+local KillBrick = script.Parent
+
+KillBrick.Touched:Connect(function(hit)
+	local humanoid = hit.Parent:FindFirstChildOfClass("Humanoid")
+    if humanoid ~= nil then
+        if humanoid.Health > 0 then
+            humanoid:TakeDamage(humanoid.MaxHealth)
+        end
+    end
+end)
+     if humanoid.Health > 0 then
+        print."Nigel goated"
+    else print."osher gay"
